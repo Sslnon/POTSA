@@ -1,0 +1,1 @@
+{"audio": "/path/to/your/1234.wav", "utt_id": 1234, "prompt": "<|en|><|st|>", "gt": "English<|st|>Chinese", "source": "fleurs_en_us"}
