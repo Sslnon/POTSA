@@ -1,7 +1,4 @@
-# POTSA: Cross-Lingual Speech Alignment Framework for Low-Resource Speech-to-Text Translation
-
-Open-source code release for our ICASSP 2026 paper:  
-**"POTSA: Cross-Lingual Speech Alignment Framework for Low-Resource Speech-to-Text Translation"**  
+# POTSA: Cross-Lingual Speech Alignment Framework for Speech-to-Text Translation
 
 
 ## 📌 Introduction
